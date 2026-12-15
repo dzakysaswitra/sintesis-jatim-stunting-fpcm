@@ -17,7 +17,13 @@ It transforms **4 years of panel data (`2021–2024`) across all 38 regencies an
 
 ## Architecture & Pipeline Flow
 
-![SINTESIS JATIM FPCM Architecture](./assets/sintesis_architecture.svg)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dzakysaswitra/sintesis-jatim-stunting-fpcm/main/assets/sintesis_architecture_light.svg" />
+  <picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dzakysaswitra/sintesis-jatim-stunting-fpcm/main/assets/sintesis_architecture_light.svg" />
+  <img src="./assets/sintesis_architecture.svg" alt="SINTESIS JATIM FPCM Architecture" />
+</picture>
+</picture>
 
 ---
 
